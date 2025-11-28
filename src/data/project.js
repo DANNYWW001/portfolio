@@ -38,12 +38,7 @@ export const projects = [
     year: 2025,
     role: "Full-Stack Developer",
     liveUrl: "https://world-countries-smoky.vercel.app/",
-    githubUrl: [
-      {
-        label: "Frontend",
-        url: "https://github.com/DANNYWW001/World-Countries.git",
-      },
-    ],
+    githubUrl: "https://github.com/DANNYWW001/World-Countries.git"
   },
   {
     type: "Conceptual Work, after a good learning of Backend Development",
