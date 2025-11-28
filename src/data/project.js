@@ -3,8 +3,48 @@ import fyloimage from "../assets/fyloimage.png";
 import movieappimage from "../assets/movieappimage.png";
 import impulseimage from "../assets/impulseimage.png";
 import trexximage from "../assets/trexximage.png";
+import betahouseimage from "../assets/BetaHouse.png";
+import worldcountriesimage from "../assets/WorldCountries.png";
 
 export const projects = [
+  {
+    type: "intership, web application fullstack development (front-end and backend)",
+    image: betahouseimage,
+    alt: "Beta-House",
+    title: "Beta House",
+    description:
+      "This project was built from the ground up as a full-stack web application designed to manage rental properties and tenants efficiently. The frontend was developed using React functional components, hooks, React Router, and Tailwind CSS to ensure a responsive and user-friendly interface. The backend was built with Node.js and Express, providing robust API endpoints for data management. MongoDB was used as the database to store property and tenant information securely. Key features of the application include user authentication, property listing management. The project aimed to streamline property management tasks for users while providing users with an easy-to-use platform for their immediate property needs.",
+    year: 2025,
+    role: "Full-Stack Developer (frontend and backend)",
+    liveUrl: "https://betahouse-frontend-jade.vercel.app/",
+    githubUrl: [
+      {
+        label: "Frontend",
+        url: "https://github.com/DANNYWW001/betahouse-frontend.git",
+      },
+      {
+        label: "Backend",
+        url: "https://github.com/DANNYWW001/betahouse-backend.git",
+      },
+    ],
+  },
+  {
+    type: "intership, Api integration and Full-Stack Development",
+    image: worldcountriesimage,
+    alt: "World Countries",
+    title: "world-countries-info",
+    description:
+      "This project involved building a frontend design with Api integration for fetching and displaying data about countries around the world. The application was developed using React functional components, hooks, and React Router for seamless navigation. Tailwind CSS was utilized to create a responsive and visually appealing user interface. The project focused on delivering an informative experience by allowing users to explore various countries' details through dynamic API calls. This internship project provided valuable hands-on experience",
+    year: 2025,
+    role: "Full-Stack Developer",
+    liveUrl: "https://world-countries-smoky.vercel.app/",
+    githubUrl: [
+      {
+        label: "Frontend",
+        url: "https://github.com/DANNYWW001/World-Countries.git",
+      },
+    ],
+  },
   {
     type: "Conceptual Work, after a good learning of Backend Development",
     image: torriimage,
