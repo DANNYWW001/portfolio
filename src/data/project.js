@@ -4,7 +4,7 @@ import movieappimage from "../assets/movieappimage.png";
 import impulseimage from "../assets/impulseimage.png";
 import trexximage from "../assets/trexximage.png";
 import betahouseimage from "../assets/BetaHouse.png";
-import worldcountriesimage from "../assets/WorldCountries.png";
+import worldcountriesimage from "../assets/Worldcountries.png";
 
 export const projects = [
   {
